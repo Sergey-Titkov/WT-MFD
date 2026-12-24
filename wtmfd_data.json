@@ -36911,10 +36911,490 @@
             ]
         ]
     },
+    "f_16c_block_50_britain_killstreak": {
+        "PlaneID": "f_16c_block_50_britain_killstreak",
+        "Name": {
+            "English": "☢F-16CM Block 50 Fighting Falcon"
+        },
+        "fmFile": "fm/f_16c_block_50.blkx",
+        "Type": "fighter",
+        "RWR": {
+            "Range": 70000.0,
+            "TargetRangeMin": 5000.0,
+            "TargetRangeMax": 50000.0
+        },
+        "FmID": "f_16c_block_50",
+        "Length": 15.1,
+        "WingSpan": [
+            [
+                0,
+                9.44
+            ]
+        ],
+        "WingArea": [
+            [
+                0,
+                27.9
+            ]
+        ],
+        "EmptyMass": 9031,
+        "MaxFuelMass": 6398.0,
+        "VNE": [
+            [
+                0,
+                1555
+            ]
+        ],
+        "MNE": [
+            [
+                0,
+                2.2
+            ]
+        ],
+        "VLO": 482.0,
+        "Flaps": {
+            "Combat": 20.0,
+            "Takeoff": 99.0
+        },
+        "VFE": [
+            [
+                0.2,
+                1018.0
+            ],
+            [
+                1.0,
+                463.0
+            ]
+        ],
+        "CritWingOverload": [
+            [
+                0,
+                -400000.0,
+                770000.0
+            ]
+        ],
+        "NumEngines": 1,
+        "RPM": {
+            "RPMMin": 6500,
+            "RPMMax": 15050,
+            "RPMMaxAllowed": 15500
+        },
+        "MaxNitro": 0.0,
+        "NitroConsum": 0.0,
+        "CritAoA": [
+            [
+                0,
+                29.0,
+                -20.0,
+                29.0,
+                -20.0
+            ]
+        ]
+    },
+    "f_16c_block_50_france_killstreak": {
+        "PlaneID": "f_16c_block_50_france_killstreak",
+        "Name": {
+            "English": "☢F-16CM Block 50 Fighting Falcon"
+        },
+        "fmFile": "fm/f_16c_block_50.blkx",
+        "Type": "fighter",
+        "RWR": {
+            "Range": 70000.0,
+            "TargetRangeMin": 5000.0,
+            "TargetRangeMax": 50000.0
+        },
+        "FmID": "f_16c_block_50",
+        "Length": 15.1,
+        "WingSpan": [
+            [
+                0,
+                9.44
+            ]
+        ],
+        "WingArea": [
+            [
+                0,
+                27.9
+            ]
+        ],
+        "EmptyMass": 9031,
+        "MaxFuelMass": 6398.0,
+        "VNE": [
+            [
+                0,
+                1555
+            ]
+        ],
+        "MNE": [
+            [
+                0,
+                2.2
+            ]
+        ],
+        "VLO": 482.0,
+        "Flaps": {
+            "Combat": 20.0,
+            "Takeoff": 99.0
+        },
+        "VFE": [
+            [
+                0.2,
+                1018.0
+            ],
+            [
+                1.0,
+                463.0
+            ]
+        ],
+        "CritWingOverload": [
+            [
+                0,
+                -400000.0,
+                770000.0
+            ]
+        ],
+        "NumEngines": 1,
+        "RPM": {
+            "RPMMin": 6500,
+            "RPMMax": 15050,
+            "RPMMaxAllowed": 15500
+        },
+        "MaxNitro": 0.0,
+        "NitroConsum": 0.0,
+        "CritAoA": [
+            [
+                0,
+                29.0,
+                -20.0,
+                29.0,
+                -20.0
+            ]
+        ]
+    },
+    "f_16c_block_50_germany_killstreak": {
+        "PlaneID": "f_16c_block_50_germany_killstreak",
+        "Name": {
+            "English": "☢F-16CM Block 50 Fighting Falcon"
+        },
+        "fmFile": "fm/f_16c_block_50.blkx",
+        "Type": "fighter",
+        "RWR": {
+            "Range": 70000.0,
+            "TargetRangeMin": 5000.0,
+            "TargetRangeMax": 50000.0
+        },
+        "FmID": "f_16c_block_50",
+        "Length": 15.1,
+        "WingSpan": [
+            [
+                0,
+                9.44
+            ]
+        ],
+        "WingArea": [
+            [
+                0,
+                27.9
+            ]
+        ],
+        "EmptyMass": 9031,
+        "MaxFuelMass": 6398.0,
+        "VNE": [
+            [
+                0,
+                1555
+            ]
+        ],
+        "MNE": [
+            [
+                0,
+                2.2
+            ]
+        ],
+        "VLO": 482.0,
+        "Flaps": {
+            "Combat": 20.0,
+            "Takeoff": 99.0
+        },
+        "VFE": [
+            [
+                0.2,
+                1018.0
+            ],
+            [
+                1.0,
+                463.0
+            ]
+        ],
+        "CritWingOverload": [
+            [
+                0,
+                -400000.0,
+                770000.0
+            ]
+        ],
+        "NumEngines": 1,
+        "RPM": {
+            "RPMMin": 6500,
+            "RPMMax": 15050,
+            "RPMMaxAllowed": 15500
+        },
+        "MaxNitro": 0.0,
+        "NitroConsum": 0.0,
+        "CritAoA": [
+            [
+                0,
+                29.0,
+                -20.0,
+                29.0,
+                -20.0
+            ]
+        ]
+    },
+    "f_16c_block_50_italy_killstreak": {
+        "PlaneID": "f_16c_block_50_italy_killstreak",
+        "Name": {
+            "English": "☢F-16CM Block 50 Fighting Falcon"
+        },
+        "fmFile": "fm/f_16c_block_50.blkx",
+        "Type": "fighter",
+        "RWR": {
+            "Range": 70000.0,
+            "TargetRangeMin": 5000.0,
+            "TargetRangeMax": 50000.0
+        },
+        "FmID": "f_16c_block_50",
+        "Length": 15.1,
+        "WingSpan": [
+            [
+                0,
+                9.44
+            ]
+        ],
+        "WingArea": [
+            [
+                0,
+                27.9
+            ]
+        ],
+        "EmptyMass": 9031,
+        "MaxFuelMass": 6398.0,
+        "VNE": [
+            [
+                0,
+                1555
+            ]
+        ],
+        "MNE": [
+            [
+                0,
+                2.2
+            ]
+        ],
+        "VLO": 482.0,
+        "Flaps": {
+            "Combat": 20.0,
+            "Takeoff": 99.0
+        },
+        "VFE": [
+            [
+                0.2,
+                1018.0
+            ],
+            [
+                1.0,
+                463.0
+            ]
+        ],
+        "CritWingOverload": [
+            [
+                0,
+                -400000.0,
+                770000.0
+            ]
+        ],
+        "NumEngines": 1,
+        "RPM": {
+            "RPMMin": 6500,
+            "RPMMax": 15050,
+            "RPMMaxAllowed": 15500
+        },
+        "MaxNitro": 0.0,
+        "NitroConsum": 0.0,
+        "CritAoA": [
+            [
+                0,
+                29.0,
+                -20.0,
+                29.0,
+                -20.0
+            ]
+        ]
+    },
+    "f_16c_block_50_killstreak": {
+        "PlaneID": "f_16c_block_50_killstreak",
+        "Name": {
+            "English": "☢F-16CM Block 50 Fighting Falcon"
+        },
+        "fmFile": "fm/f_16c_block_50.blkx",
+        "Type": "fighter",
+        "RWR": {
+            "Range": 70000.0,
+            "TargetRangeMin": 5000.0,
+            "TargetRangeMax": 50000.0
+        },
+        "FmID": "f_16c_block_50",
+        "Length": 15.1,
+        "WingSpan": [
+            [
+                0,
+                9.44
+            ]
+        ],
+        "WingArea": [
+            [
+                0,
+                27.9
+            ]
+        ],
+        "EmptyMass": 9031,
+        "MaxFuelMass": 6398.0,
+        "VNE": [
+            [
+                0,
+                1555
+            ]
+        ],
+        "MNE": [
+            [
+                0,
+                2.2
+            ]
+        ],
+        "VLO": 482.0,
+        "Flaps": {
+            "Combat": 20.0,
+            "Takeoff": 99.0
+        },
+        "VFE": [
+            [
+                0.2,
+                1018.0
+            ],
+            [
+                1.0,
+                463.0
+            ]
+        ],
+        "CritWingOverload": [
+            [
+                0,
+                -400000.0,
+                770000.0
+            ]
+        ],
+        "NumEngines": 1,
+        "RPM": {
+            "RPMMin": 6500,
+            "RPMMax": 15050,
+            "RPMMaxAllowed": 15500
+        },
+        "MaxNitro": 0.0,
+        "NitroConsum": 0.0,
+        "CritAoA": [
+            [
+                0,
+                29.0,
+                -20.0,
+                29.0,
+                -20.0
+            ]
+        ]
+    },
     "f_16c_block_50_missile_test": {
         "PlaneID": "f_16c_block_50_missile_test",
         "Name": {
             "English": "F-16CM Block 50 Fighting Falcon"
+        },
+        "fmFile": "fm/f_16c_block_50.blkx",
+        "Type": "fighter",
+        "RWR": {
+            "Range": 70000.0,
+            "TargetRangeMin": 5000.0,
+            "TargetRangeMax": 50000.0
+        },
+        "FmID": "f_16c_block_50",
+        "Length": 15.1,
+        "WingSpan": [
+            [
+                0,
+                9.44
+            ]
+        ],
+        "WingArea": [
+            [
+                0,
+                27.9
+            ]
+        ],
+        "EmptyMass": 9031,
+        "MaxFuelMass": 6398.0,
+        "VNE": [
+            [
+                0,
+                1555
+            ]
+        ],
+        "MNE": [
+            [
+                0,
+                2.2
+            ]
+        ],
+        "VLO": 482.0,
+        "Flaps": {
+            "Combat": 20.0,
+            "Takeoff": 99.0
+        },
+        "VFE": [
+            [
+                0.2,
+                1018.0
+            ],
+            [
+                1.0,
+                463.0
+            ]
+        ],
+        "CritWingOverload": [
+            [
+                0,
+                -400000.0,
+                770000.0
+            ]
+        ],
+        "NumEngines": 1,
+        "RPM": {
+            "RPMMin": 6500,
+            "RPMMax": 15050,
+            "RPMMaxAllowed": 15500
+        },
+        "MaxNitro": 0.0,
+        "NitroConsum": 0.0,
+        "CritAoA": [
+            [
+                0,
+                29.0,
+                -20.0,
+                29.0,
+                -20.0
+            ]
+        ]
+    },
+    "f_16c_block_50_sweden_killstreak": {
+        "PlaneID": "f_16c_block_50_sweden_killstreak",
+        "Name": {
+            "English": "☢F-16CM Block 50 Fighting Falcon"
         },
         "fmFile": "fm/f_16c_block_50.blkx",
         "Type": "fighter",
